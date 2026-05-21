@@ -1,0 +1,2 @@
+print(HejHej)
+print(Hejdå)
